@@ -14,6 +14,11 @@ Analysis of secure, battle-tested protocols to demonstrate a deep understanding 
 * **Simulation Stack:** Foundry (Mainnet Forking, Advanced Integration Testing)
 * **Status:** [Read Deep-Dive Analysis](./protocol-reviews/aave-v4/)
 
+#### 🔹 Lido Staking Modules (CSM) — Permissionless Validator Security & Bond Accounting
+* **Core Focus:** Deposit Security Module (DSM) Guardian Gating, Optimistic Key Queuing & Nonce Invalidation, stETH Collateral Encumbrance
+* **Simulation Stack:** Foundry (Ethereum Mainnet Forking, Insider Threat & Invariant Testing)
+* **Status:** [Read Deep-Dive Analysis](./protocol-reviews/lido-csm/)
+
 ---
 
 ## 🛠️ Tech Stack & Tooling
@@ -28,7 +33,16 @@ I leverage industry-standard security tools and development frameworks to perfor
 
 ```text
 └── protocol-reviews/
-    └── aave-v4/
-        ├── Deep-Dive.md        # Architectural breakdown & threat modeling (Hub/Spoke)
-        └── simulations/        # Mainnet fork simulation scripts & integration tests
+    ├── aave-v4/
+    │   ├── src/
+    │   │   └── interfaces/
+    │   │       └── InterfacesForTest.sol
+    │   └── test/
+    │       └── HubAndSpokeExploitTest.t.sol
+    └── lido-staking-modules(csm)/
+        ├── src/
+        │   └── interfaces/
+        │       └── InterfacesForTest.sol
+        └── test/
+            └── CSModuleMaliciousNodeOperator.t.sol
 ```
